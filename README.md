@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Tatiana Lopes! 👋
 
-<!--
-**tatiana-lopes-dev/tatiana-lopes-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Systems Analysis and Development Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a first-year Systems Analysis and Development student at Estácio de Sá, Brazil.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have 14 years of professional experience in the electronics manufacturing industry and am now building my career in Information Technology.
+
+### 💻 Currently Learning
+- Python Programming
+- Programming Logic
+- SQL and Databases
+- Software Development
+- Git and GitHub
+
+### 🛠️ Skills
+- Python – Basic
+- Microsoft Excel – Advanced
+- Programming Logic – Fundamentals
+- Business Communication
+- Teamwork and Problem-Solving
+
+### 🎯 Career Goals
+- Develop practical software development skills.
+- Build projects and expand my portfolio.
+- Grow professionally in the IT industry.
+- Explore international career opportunities.
+
+### 🌎 About Me
+- 📍 Brazil
+- 🎓 Estácio de Sá – Systems Analysis and Development
+- 💻 Interested in Software Development and IT
+- 📚 Always learning and improving.
+
+### 🔗 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/tatiana-lopes-5441b631/
+
+---
+
+⭐ Thanks for visiting my GitHub profile!
