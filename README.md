@@ -32,6 +32,7 @@ I have 14 years of professional experience in the electronics manufacturing indu
 
 
 ### 📜 Certifications
+- Networking Basics — Cisco Networking Academy (Dec 2026)
 - Database 1: Fundamentals — Instituto Federal do Rio Grande do Sul (IFRS) (Dec 2026)
 - Introduction to Cybersecurity — Cisco Networking Academy (Dec 2026)
 - SCRUM: Managing Software Projects with Agility — IFRS (Dec 2026)
