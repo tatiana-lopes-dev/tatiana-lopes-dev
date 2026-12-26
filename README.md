@@ -46,6 +46,7 @@ I have 14 years of professional experience in the electronics manufacturing indu
 
 
 ### 📜 Certifications
+- Python Fundamental 1 — Instituto Federal de Santa Catarina (IFSC) / Aprenda Mais (Dec 2026)
 - Linux Fundamental 1 — Instituto Federal do Rio Grande do Sul (IFRS) (Dec 2026)
 - Networking Basics — Cisco Networking Academy (Dec 2026)
 - Database 1: Fundamentals — Instituto Federal do Rio Grande do Sul (IFRS) (Dec 2026)
